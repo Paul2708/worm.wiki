@@ -22,13 +22,13 @@ In the following, frequently asked questions (i.e., questions I ask myself) are 
 
 **Q1: Why should I use worm?**
 
-That's the neat part: You shouldn't... unless you are developing a fun project with and simple use case and you are too lazy to implement the SQL stuff yourself.
+That's the neat part: You shouldn't... unless you are developing a fun project with a simple use case and you are too lazy to implement the SQL stuff yourself.
 This ORM should not be used in any production environment due to the lack of features.
 
 **Q2: If it is not recommended to use, why does it exist?**
 
 I was curious about Spring Data's implementation of repository interfaces.
-You create an interface without an implementation and after Spring magic happens, you can manipulate a database? That seemed pretty cool to me so I tried to come up with an own implementation.
+You create an interface without an implementation, and after Spring magic happens, you can manipulate a database. That seemed pretty cool to me, so I tried to develop my own implementation.
 
 Also, integrating Spring Data into smaller projects without Spring Boot and its configuration is not straightforward (at least for me).
 Therefore, I tried to come up with an easy-to-use and configurable solution.
