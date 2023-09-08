@@ -4,7 +4,7 @@
     2. [Capabilities and Limitations](https://github.com/Paul2708/worm/wiki/What-is-worm%3F#capabilities-and-limitations)
     3. [Frequently Asked Questions (FAQ)](https://github.com/Paul2708/worm/wiki/What-is-worm%3F#frequently-asked-questions-faq)
 2. **[Getting Started](https://github.com/Paul2708/worm/wiki/Getting-Started)**
-    1. [Add Dependency]()
+    1. [Add Dependency](https://github.com/Paul2708/worm/wiki/Add-Dependency)
     2. [Define Entities]()
     3. [Create Database and Repository]()
     4. [Declare Custom Methods]()
