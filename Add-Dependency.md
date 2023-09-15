@@ -17,7 +17,7 @@ You can use the following snippets to include worm as a dependency directly.
 ```
 
 **Gradle**
-```kotlin
+```
 repositories {
     maven("https://eldonexus.de/repository/maven-public/")
 }
