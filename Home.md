@@ -1,1 +1,3 @@
-Welcome to the worm wiki!
+**Welcome to the worm wiki!**
+
+Checkout the sidebar to get started.
