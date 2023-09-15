@@ -10,6 +10,7 @@ Consider the following example:
 public class Person {
 
   @Identifier
+  @MaxLength(128)
   @Attribute("email")
   private String email;
 }
