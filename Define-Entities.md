@@ -39,7 +39,7 @@ Currently, the following data types are supported out-of-the-box (i.e., can be a
 - `LocalDateTime`
 - `Set`, `List`, `Map`, `Array`
 
-It is also possible to reference another entity (see [Reference](#reference)).
+It is also possible to reference another entity (see [References](#references)).
 
 
 ***
