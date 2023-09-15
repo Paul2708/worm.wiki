@@ -56,10 +56,13 @@ Every entity must have exactly one identifier.
 public class Person {
   
   @Identifier
+  @MaxLength(128)
   @Attribute("email")
   private String emailAddress;
 }
 ```
+
+> ℹ️  If the identifier has the type `String`, it must have the annotation `@MaxLength` as well.
 
 If your entity does not have a natural identifier, it can be automatically generated for you.
 Currently, the following generators are supported out of the box:
