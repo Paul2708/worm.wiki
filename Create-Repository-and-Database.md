@@ -27,6 +27,15 @@ PersonRepository repository = Repository.create(PersonRepository.class, Person.c
 
 The variable `database` refers to a specific database implementation described in the following.
 
+Now, the repository `PersonRepository` provides the following CRUD operations without implementing them manually:
+
+- `Collection<Person> findAll();`
+- `Optional<Person> findById(String email);`
+- `void delete(Person person);`
+- `Person save(Person person);`
+
+Next to these operations, it is possible to declare [custom methods]() for more specific functionality.
+
 ## Database
 Worm offers an in-memory "database" (a simple `Map`) and a MySQL implementation.
 
