@@ -12,7 +12,7 @@ You can use the following snippets to include worm as a dependency directly.
 <dependency>
     <groupId>de.paul2708</groupId>
     <artifactId>worm</artifactId>
-    <version>0.0.1</version>
+    <version>0.2.0</version>
 </dependency>
 ```
 
@@ -23,6 +23,6 @@ repositories {
 }
 
 dependencies {
-    implementation("de.paul2708:worm:0.0.1")
+    implementation("de.paul2708:worm:0.2.0")
 }
 ```
