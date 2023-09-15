@@ -5,7 +5,7 @@
     3. [Frequently Asked Questions (FAQ)](https://github.com/Paul2708/worm/wiki/What-is-worm%3F#frequently-asked-questions-faq)
 2. **[Getting Started](https://github.com/Paul2708/worm/wiki/Getting-Started)**
     1. [Add Dependency](https://github.com/Paul2708/worm/wiki/Add-Dependency)
-    2. [Define Entities]()
+    2. [Define Entities](https://github.com/Paul2708/worm/wiki/Define-Entities)
     3. [Create Database and Repository]()
     4. [Declare Custom Methods]()
     5. [Toy Example: Rental Management]()
